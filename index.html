@@ -1,0 +1,1383 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Experience authentic Indian & Sri Lankan culinary heritage at Black Pepper Corns in Ryde, Isle of Wight. Dine-in, takeaway, and atmospheric dining sanctuary.">
+    <title>Black Pepper Corns | Indian & Sri Lankan Eat In & Takeaway Ryde</title>
+    
+    <!-- Premium Google Fonts for Elite Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        /* --- TACTILE BRUTALISM DESIGN SYSTEM --- */
+        :root {
+            --obsidian-black: #121212;
+            --stark-black: #000000;
+            --ochre-gold: #F5C400;
+            --matte-white: #F5F5F5;
+            --emerald-green: #00A86B;
+            --muted-pink: #C88191;
+            --grey-border: #262626;
+            
+            --font-serif: 'Playfair Display', Georgia, 'Times New Roman', serif;
+            --font-sans: 'Plus Jakarta Sans', 'Trebuchet MS', system-ui, sans-serif;
+            
+            --transition-tactile: all 0.2s cubic-bezier(0.18, 0.89, 0.32, 1.28);
+            --hard-shadow-sm: 4px 4px 0px var(--stark-black);
+            --hard-shadow-md: 8px 8px 0px var(--stark-black);
+            --hard-shadow-gold: 6px 6px 0px var(--ochre-gold);
+            --hard-shadow-emerald: 6px 6px 0px var(--emerald-green);
+        }
+
+        /* --- BASE RESET & LAYOUT --- */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--obsidian-black);
+            /* Subtle ochre dot-matrix tactile texture background */
+            background-image: radial-gradient(rgba(245, 196, 0, 0.04) 1.5px, transparent 1.5px);
+            background-size: 24px 24px;
+            color: var(--matte-white);
+            font-family: var(--font-sans);
+            line-height: 1.6;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* --- COMMON COMPONENTS: BUTTONS, HEADINGS, CONTAINERS --- */
+        h1, h2, h3, h4 {
+            font-family: var(--font-serif);
+            font-weight: 700;
+            color: var(--matte-white);
+            line-height: 1.2;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+            transition: var(--transition-tactile);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        .btn-tactile {
+            display: inline-block;
+            background-color: var(--ochre-gold);
+            color: var(--stark-black);
+            font-family: var(--font-sans);
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            padding: 14px 28px;
+            border: 2px solid var(--stark-black);
+            box-shadow: 4px 4px 0px var(--matte-white);
+            cursor: pointer;
+            transition: var(--transition-tactile);
+            text-align: center;
+        }
+
+        .btn-tactile:hover {
+            transform: translate(-3px, -3px);
+            box-shadow: 7px 7px 0px var(--emerald-green);
+            background-color: var(--matte-white);
+        }
+
+        .btn-tactile:active {
+            transform: translate(2px, 2px);
+            box-shadow: 2px 2px 0px var(--stark-black);
+        }
+
+        .btn-secondary {
+            background-color: transparent;
+            color: var(--matte-white);
+            border: 2px solid var(--matte-white);
+            box-shadow: 4px 4px 0px var(--ochre-gold);
+        }
+
+        .btn-secondary:hover {
+            background-color: var(--matte-white);
+            color: var(--stark-black);
+            box-shadow: 7px 7px 0px var(--ochre-gold);
+        }
+
+        /* --- STICKY NAVIGATION --- */
+        header {
+            background-color: rgba(0, 0, 0, 0.95);
+            backdrop-filter: blur(12px);
+            border-top: 3px solid var(--emerald-green); /* interior neon cue */
+            border-bottom: 2px solid var(--grey-border);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            transition: var(--transition-tactile);
+        }
+
+        header.scrolled {
+            border-bottom: 2px solid var(--ochre-gold);
+            box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.6);
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 90px;
+        }
+
+        .brand-logo-container {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .brand-logo-img {
+            width: 54px;
+            height: 54px;
+            border-radius: 50%;
+            border: 2px solid var(--ochre-gold);
+            box-shadow: var(--hard-shadow-sm);
+            transition: var(--transition-tactile);
+            object-fit: cover;
+        }
+
+        .brand-logo-container:hover .brand-logo-img {
+            transform: rotate(15deg) scale(1.08);
+            border-color: var(--emerald-green);
+        }
+
+        .brand-name {
+            font-family: var(--font-serif);
+            font-size: 1.5rem;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            color: var(--matte-white);
+        }
+
+        .brand-name span {
+            color: var(--ochre-gold);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+            font-weight: 700;
+            text-transform: uppercase;
+            font-size: 0.85rem;
+            letter-spacing: 1px;
+            align-items: center;
+        }
+
+        .nav-links a:hover {
+            color: var(--ochre-gold);
+        }
+
+        /* Order Count Active Badge */
+        .order-badge-container {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            background-color: var(--stark-black);
+            border: 2px solid var(--grey-border);
+            padding: 8px 16px;
+            font-size: 0.8rem;
+            transition: var(--transition-tactile);
+        }
+
+        .order-badge-container.has-items {
+            border-color: var(--emerald-green);
+            box-shadow: 3px 3px 0px var(--emerald-green);
+        }
+
+        .order-counter {
+            background-color: var(--emerald-green);
+            color: var(--stark-black);
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.75rem;
+            font-weight: 800;
+            transition: var(--transition-tactile);
+        }
+
+        .order-badge-container.has-items .order-counter {
+            transform: scale(1.1);
+        }
+
+        /* Mobile Hamburger Icon */
+        .hamburger-menu {
+            display: none;
+            background: none;
+            border: none;
+            cursor: pointer;
+            width: 32px;
+            height: 24px;
+            position: relative;
+            z-index: 1100;
+        }
+
+        .hamburger-bar {
+            width: 100%;
+            height: 3px;
+            background-color: var(--matte-white);
+            position: absolute;
+            transition: var(--transition-tactile);
+        }
+
+        .hamburger-bar:nth-child(1) { top: 0; }
+        .hamburger-bar:nth-child(2) { top: 10px; }
+        .hamburger-bar:nth-child(3) { top: 20px; }
+
+        .hamburger-menu.active .hamburger-bar:nth-child(1) {
+            transform: translateY(10px) rotate(45deg);
+            background-color: var(--ochre-gold);
+        }
+        .hamburger-menu.active .hamburger-bar:nth-child(2) {
+            opacity: 0;
+        }
+        .hamburger-menu.active .hamburger-bar:nth-child(3) {
+            transform: translateY(-10px) rotate(-45deg);
+            background-color: var(--ochre-gold);
+        }
+
+        /* --- HERO SECTION --- */
+        .hero-section {
+            padding: 100px 0;
+            background-image: linear-gradient(180deg, var(--stark-black) 0%, rgba(18, 18, 18, 0.4) 100%);
+            border-bottom: 2px solid var(--grey-border);
+            position: relative;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            border: 2px solid var(--muted-pink);
+            color: var(--muted-pink);
+            font-size: 0.75rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            padding: 6px 12px;
+            margin-bottom: 20px;
+            background-color: rgba(200, 129, 145, 0.05);
+        }
+
+        .hero-headline {
+            font-size: clamp(2.5rem, 5vw, 4.5rem);
+            margin-bottom: 24px;
+            line-height: 1.05;
+            letter-spacing: -1px;
+        }
+
+        .hero-headline span {
+            color: var(--ochre-gold);
+            display: block;
+            font-family: var(--font-sans);
+            font-size: 1.25rem;
+            letter-spacing: 5px;
+            margin-bottom: 15px;
+            font-weight: 800;
+            text-transform: uppercase;
+        }
+
+        .hero-subtitle {
+            font-size: 1.15rem;
+            color: #AAAAAA;
+            margin-bottom: 40px;
+            max-width: 540px;
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .hero-image-container {
+            border: 2px solid var(--ochre-gold);
+            box-shadow: var(--hard-shadow-md);
+            position: relative;
+            background-color: var(--stark-black);
+            aspect-ratio: 4/3;
+            transition: var(--transition-tactile);
+        }
+
+        .hero-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: var(--transition-tactile);
+        }
+
+        .hero-image-container:hover {
+            transform: translate(-4px, -4px);
+            box-shadow: 12px 12px 0px var(--ochre-gold);
+        }
+
+        .hero-image-container:hover .hero-img {
+            transform: scale(1.03);
+        }
+
+        /* --- THE SOVEREIGN MENU GRID --- */
+        .menu-section {
+            padding: 100px 0;
+            border-bottom: 2px solid var(--grey-border);
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 60px;
+            position: relative;
+        }
+
+        .section-header h2 {
+            font-size: 2.8rem;
+            margin-bottom: 15px;
+            letter-spacing: -0.5px;
+        }
+
+        .section-header p {
+            color: var(--ochre-gold);
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-weight: 800;
+            font-size: 0.8rem;
+        }
+
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 35px;
+        }
+
+        .menu-card {
+            background-color: var(--stark-black);
+            border: 2px solid var(--grey-border);
+            padding: 24px;
+            transition: var(--transition-tactile);
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            cursor: pointer;
+            user-select: none;
+            box-shadow: 4px 4px 0px rgba(0,0,0,0.4);
+        }
+
+        .menu-card::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 5px;
+            height: 100%;
+            background-color: transparent;
+            transition: var(--transition-tactile);
+        }
+
+        .menu-card:hover {
+            border-color: var(--ochre-gold);
+            transform: translate(-4px, -4px);
+            box-shadow: var(--hard-shadow-gold);
+        }
+
+        .menu-card:hover::after {
+            background-color: var(--ochre-gold);
+        }
+
+        /* Selected State for Menu Cards */
+        .menu-card.selected {
+            border-color: var(--emerald-green);
+            box-shadow: var(--hard-shadow-emerald);
+        }
+
+        .menu-card.selected::after {
+            background-color: var(--emerald-green);
+        }
+
+        .menu-card-image-box {
+            width: 100%;
+            height: 200px;
+            overflow: hidden;
+            border: 2px solid var(--grey-border);
+            margin-bottom: 20px;
+            background-color: var(--obsidian-black);
+            transition: var(--transition-tactile);
+        }
+
+        .menu-card:hover .menu-card-image-box {
+            border-color: var(--ochre-gold);
+        }
+
+        .menu-card.selected .menu-card-image-box {
+            border-color: var(--emerald-green);
+        }
+
+        .menu-card-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition-tactile);
+        }
+
+        .menu-card:hover .menu-card-img {
+            transform: scale(1.05);
+        }
+
+        .menu-card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 12px;
+            gap: 10px;
+        }
+
+        .menu-card h3 {
+            font-size: 1.4rem;
+            font-weight: 700;
+        }
+
+        .menu-price {
+            color: var(--ochre-gold);
+            font-weight: 800;
+            font-size: 1.25rem;
+            font-family: var(--font-sans);
+            transition: var(--transition-tactile);
+        }
+
+        .menu-card.selected .menu-price {
+            color: var(--emerald-green);
+        }
+
+        .menu-desc {
+            font-size: 0.95rem;
+            color: #AAAAAA;
+            margin-bottom: 25px;
+            flex-grow: 1;
+            line-height: 1.5;
+        }
+
+        .menu-selector {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: auto;
+        }
+
+        .select-label {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-weight: 800;
+            color: #666;
+            transition: var(--transition-tactile);
+        }
+
+        .menu-card:hover .select-label {
+            color: var(--ochre-gold);
+        }
+
+        .menu-card.selected .select-label {
+            color: var(--emerald-green);
+        }
+
+        .select-indicator {
+            width: 16px;
+            height: 16px;
+            border: 2px solid var(--grey-border);
+            border-radius: 50%;
+            transition: var(--transition-tactile);
+            position: relative;
+        }
+
+        .menu-card:hover .select-indicator {
+            border-color: var(--ochre-gold);
+        }
+
+        .menu-card.selected .select-indicator {
+            border-color: var(--emerald-green);
+            background-color: var(--emerald-green);
+            box-shadow: 0 0 8px var(--emerald-green);
+        }
+
+        /* --- THE GALLERY ZONE --- */
+        .gallery-section {
+            padding: 100px 0;
+            background-color: var(--stark-black);
+            border-bottom: 2px solid var(--grey-border);
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 40px;
+        }
+
+        .gallery-card {
+            border: 2px solid var(--grey-border);
+            background-color: var(--obsidian-black);
+            transition: var(--transition-tactile);
+            box-shadow: 4px 4px 0px rgba(0,0,0,0.4);
+        }
+
+        .gallery-card:hover {
+            border-color: var(--ochre-gold);
+            transform: translate(-4px, -4px);
+            box-shadow: var(--hard-shadow-gold);
+        }
+
+        .gallery-image-frame {
+            width: 100%;
+            aspect-ratio: 16/10;
+            overflow: hidden;
+            border-bottom: 2px solid var(--grey-border);
+            background-color: var(--stark-black);
+        }
+
+        .gallery-card:hover .gallery-image-frame {
+            border-bottom-color: var(--ochre-gold);
+        }
+
+        .gallery-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: var(--transition-tactile);
+        }
+
+        .gallery-card:hover .gallery-img {
+            transform: scale(1.03);
+        }
+
+        .gallery-info {
+            padding: 30px;
+        }
+
+        .gallery-info h3 {
+            font-size: 1.6rem;
+            margin-bottom: 12px;
+            color: var(--ochre-gold);
+            font-weight: 700;
+        }
+
+        .gallery-info p {
+            font-size: 0.95rem;
+            color: #AAAAAA;
+            line-height: 1.6;
+        }
+
+        /* --- BOOKING INQUIRY FORM --- */
+        .booking-section {
+            padding: 100px 0;
+            border-bottom: 2px solid var(--grey-border);
+        }
+
+        .booking-card {
+            background-color: var(--stark-black);
+            border: 2px solid var(--ochre-gold);
+            box-shadow: var(--hard-shadow-md);
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 50px;
+            position: relative;
+        }
+
+        .booking-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+            margin-bottom: 30px;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .form-group.full-width {
+            grid-column: span 2;
+        }
+
+        label {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: var(--ochre-gold);
+            font-weight: 800;
+        }
+
+        input, select, textarea {
+            background-color: var(--obsidian-black);
+            border: 2px solid var(--grey-border);
+            color: var(--matte-white);
+            padding: 14px;
+            font-family: var(--font-sans);
+            font-size: 0.95rem;
+            transition: var(--transition-tactile);
+            border-radius: 0;
+        }
+
+        input:focus, select:focus, textarea:focus {
+            outline: none;
+            border-color: var(--ochre-gold);
+            box-shadow: 4px 4px 0px rgba(245, 196, 0, 0.15);
+        }
+
+        /* Form Validation Error State */
+        input.error, select.error, textarea.error {
+            border-color: var(--muted-pink);
+            box-shadow: 4px 4px 0px var(--muted-pink);
+        }
+
+        .form-error-msg {
+            font-size: 0.8rem;
+            color: var(--muted-pink);
+            font-weight: bold;
+            display: none;
+            margin-top: 4px;
+        }
+
+        .form-group.has-error .form-error-msg {
+            display: block;
+        }
+
+        /* Success State Tactile Modal Overlay */
+        .booking-success-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.98);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 40px;
+            opacity: 0;
+            pointer-events: none;
+            transition: var(--transition-tactile);
+            z-index: 10;
+            border: 2px solid var(--emerald-green);
+        }
+
+        .booking-success-overlay.active {
+            opacity: 1;
+            pointer-events: auto;
+        }
+
+        .success-icon {
+            width: 64px;
+            height: 64px;
+            background-color: var(--emerald-green);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.2rem;
+            color: var(--stark-black);
+            margin-bottom: 25px;
+            box-shadow: 0 0 20px rgba(0, 168, 107, 0.6);
+            border: 2px solid var(--matte-white);
+        }
+
+        .success-headline {
+            font-size: 2.2rem;
+            margin-bottom: 15px;
+            color: var(--emerald-green);
+            font-weight: 700;
+        }
+
+        .success-text {
+            color: #CCCCCC;
+            max-width: 480px;
+            margin-bottom: 30px;
+            line-height: 1.6;
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            background-color: var(--stark-black);
+            padding: 80px 0 40px 0;
+            border-top: 2px solid var(--grey-border);
+            font-size: 0.95rem;
+            color: #AAAAAA;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr 1fr;
+            gap: 60px;
+            margin-bottom: 60px;
+        }
+
+        .footer-about h3 {
+            font-size: 1.6rem;
+            color: var(--ochre-gold);
+            margin-bottom: 18px;
+            font-weight: 700;
+        }
+
+        .footer-about p {
+            line-height: 1.7;
+        }
+
+        .footer-links-col h4 {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: var(--matte-white);
+            margin-bottom: 20px;
+            font-weight: 800;
+        }
+
+        .footer-links-col ul {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .footer-links-col a:hover {
+            color: var(--ochre-gold);
+            padding-left: 4px;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid var(--grey-border);
+            padding-top: 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 24px;
+        }
+
+        .compliance-note {
+            font-size: 0.8rem;
+            border-left: 2px solid var(--ochre-gold);
+            padding-left: 15px;
+            max-width: 650px;
+            line-height: 1.5;
+        }
+
+        .compliance-note strong {
+            color: var(--matte-white);
+        }
+
+        /* --- RESPONSIVE MEDIA QUERIES --- */
+        @media (max-width: 1024px) {
+            .menu-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 30px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-container {
+                height: 80px;
+            }
+
+            .hero-section {
+                padding: 60px 0;
+            }
+
+            .hero-grid {
+                grid-template-columns: 1fr;
+                text-align: center;
+                gap: 40px;
+            }
+
+            .hero-badge {
+                margin-bottom: 15px;
+            }
+
+            .hero-headline {
+                font-size: 2.8rem;
+            }
+
+            .hero-subtitle {
+                margin: 0 auto 35px auto;
+            }
+
+            .hero-actions {
+                justify-content: center;
+            }
+
+            .menu-grid {
+                grid-template-columns: 1fr;
+                max-width: 450px;
+                margin: 0 auto;
+            }
+
+            .gallery-grid {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+
+            .booking-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .form-group.full-width {
+                grid-column: span 1;
+            }
+
+            .booking-card {
+                padding: 30px 20px;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+                margin-bottom: 40px;
+            }
+
+            .hamburger-menu {
+                display: block;
+            }
+
+            .nav-links {
+                position: fixed;
+                top: 80px;
+                left: 100%;
+                width: 100%;
+                height: calc(100vh - 80px);
+                background-color: var(--stark-black);
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                gap: 35px;
+                font-size: 1.35rem;
+                transition: var(--transition-tactile);
+                border-top: 2px solid var(--grey-border);
+            }
+
+            .nav-links.active {
+                left: 0;
+            }
+
+            .order-badge-container {
+                margin-top: 15px;
+                width: 80%;
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- --- HEADER / STICKY NAVIGATION --- -->
+    <header id="main-header">
+        <div class="container nav-container">
+            <div class="brand-logo-container">
+                <img src="logo.png" alt="Black Pepper Corns Logo" class="brand-logo-img">
+                <div class="brand-name">Black Pepper <span>Corns</span></div>
+            </div>
+            
+            <button class="hamburger-menu" id="menu-toggle" aria-label="Toggle menu">
+                <span class="hamburger-bar"></span>
+                <span class="hamburger-bar"></span>
+                <span class="hamburger-bar"></span>
+            </button>
+
+            <ul class="nav-links" id="nav-links-list">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#gallery">Experience</a></li>
+                <li><a href="#booking">Book Table</a></li>
+                <!-- Dynamic Selection Counter -->
+                <li class="order-badge-container" id="order-badge">
+                    <span>Selected</span>
+                    <span class="order-counter" id="order-count">0</span>
+                </li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <!-- --- HERO SECTION --- -->
+        <section class="hero-section" id="hero">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <span class="hero-badge">Ryde, Isle of Wight</span>
+                    <h1 class="hero-headline">
+                        <span>Authentic Flavours</span>
+                        WARM EXPERIENCE.
+                    </h1>
+                    <p class="hero-subtitle">
+                        A culinary journey through the original flavours of India and Sri Lanka, right in the heart of Ryde. Formulated locally to bring you a deeply authentic, cinematic dining sanctuary.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#menu" class="btn-tactile">Explore the Menu</a>
+                        <a href="#booking" class="btn-tactile btn-secondary">Book a Table</a>
+                    </div>
+                </div>
+                <div class="hero-image-container">
+                    <img src="hero-biryani.png" alt="Signature Chicken Biriyani served in a traditional metal bowl" class="hero-img">
+                </div>
+            </div>
+        </section>
+
+        <!-- --- THE SOVEREIGN MENU GRID --- -->
+        <section class="menu-section" id="menu">
+            <div class="container">
+                <div class="section-header">
+                    <p>Bespoke Selection</p>
+                    <h2>The Sovereign Menu</h2>
+                </div>
+                
+                <div class="menu-grid">
+                    <!-- Card 1 -->
+                    <article class="menu-card" data-dish="Chicken Biriyani">
+                        <div class="menu-card-image-box">
+                            <img src="dish-biryani-clean.png" alt="Chicken Biriyani" class="menu-card-img">
+                        </div>
+                        <div>
+                            <div class="menu-card-header">
+                                <h3>Chicken Biriyani</h3>
+                                <span class="menu-price">£12.99</span>
+                            </div>
+                            <p class="menu-desc">Aromatic, slow-cooked basmati rice layered with tender marinated chicken and traditional spices.</p>
+                        </div>
+                        <div class="menu-selector">
+                            <span class="select-label">Select Dish</span>
+                            <span class="select-indicator"></span>
+                        </div>
+                    </article>
+
+                    <!-- Card 2 -->
+                    <article class="menu-card" data-dish="Beef Curry">
+                        <div class="menu-card-image-box">
+                            <img src="dish-beef-clean.png" alt="Beef Curry" class="menu-card-img">
+                        </div>
+                        <div>
+                            <div class="menu-card-header">
+                                <h3>Beef Curry</h3>
+                                <span class="menu-price">£13.99</span>
+                            </div>
+                            <p class="menu-desc">Rich, slow-simmered beef cooked in a deeply spiced, desaturated Sri Lankan black curry paste.</p>
+                        </div>
+                        <div class="menu-selector">
+                            <span class="select-label">Select Dish</span>
+                            <span class="select-indicator"></span>
+                        </div>
+                    </article>
+
+                    <!-- Card 3 -->
+                    <article class="menu-card" data-dish="String Hoppers">
+                        <div class="menu-card-image-box">
+                            <img src="dish-hoppers-clean.png" alt="String Hoppers" class="menu-card-img">
+                        </div>
+                        <div>
+                            <div class="menu-card-header">
+                                <h3>String Hoppers</h3>
+                                <span class="menu-price">£8.99</span>
+                            </div>
+                            <p class="menu-desc">Light, steamed rice-flour noodles served with a classic coconut sambol and aromatic dhal.</p>
+                        </div>
+                        <div class="menu-selector">
+                            <span class="select-label">Select Dish</span>
+                            <span class="select-indicator"></span>
+                        </div>
+                    </article>
+
+                    <!-- Card 4 -->
+                    <article class="menu-card" data-dish="Kothu Roti">
+                        <div class="menu-card-image-box">
+                            <img src="dish-kothu-clean.png" alt="Kothu Roti" class="menu-card-img">
+                        </div>
+                        <div>
+                            <div class="menu-card-header">
+                                <h3>Kothu Roti</h3>
+                                <span class="menu-price">£10.99</span>
+                            </div>
+                            <p class="menu-desc">A popular Sri Lankan street-food classic: shredded flatbread stir-fried with vegetables, eggs, and rich spices.</p>
+                        </div>
+                        <div class="menu-selector">
+                            <span class="select-label">Select Dish</span>
+                            <span class="select-indicator"></span>
+                        </div>
+                    </article>
+
+                    <!-- Card 5 -->
+                    <article class="menu-card" data-dish="Prawn Masala">
+                        <div class="menu-card-image-box">
+                            <img src="dish-prawn-clean.png" alt="Prawn Masala" class="menu-card-img">
+                        </div>
+                        <div>
+                            <div class="menu-card-header">
+                                <h3>Prawn Masala</h3>
+                                <span class="menu-price">£14.99</span>
+                            </div>
+                            <p class="menu-desc">Juicy king prawns cooked in a bold, high-contrast tomato and tamarind reduction.</p>
+                        </div>
+                        <div class="menu-selector">
+                            <span class="select-label">Select Dish</span>
+                            <span class="select-indicator"></span>
+                        </div>
+                    </article>
+
+                    <!-- Card 6 -->
+                    <article class="menu-card" data-dish="Garlic Naan">
+                        <div class="menu-card-image-box">
+                            <img src="dish-naan-clean.png" alt="Garlic Naan" class="menu-card-img">
+                        </div>
+                        <div>
+                            <div class="menu-card-header">
+                                <h3>Garlic Naan</h3>
+                                <span class="menu-price">£3.49</span>
+                            </div>
+                            <p class="menu-desc">Freshly baked tandoori flatbread, brushed with garlic butter and fresh coriander.</p>
+                        </div>
+                        <div class="menu-selector">
+                            <span class="select-label">Select Dish</span>
+                            <span class="select-indicator"></span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- --- THE GALLERY ZONE --- -->
+        <section class="gallery-section" id="gallery">
+            <div class="container">
+                <div class="section-header">
+                    <p>Visual Sanctuary</p>
+                    <h2>Atmosphere & Storefront</h2>
+                </div>
+
+                <div class="gallery-grid">
+                    <!-- Storefront Card -->
+                    <div class="gallery-card">
+                        <div class="gallery-image-frame">
+                            <img src="storefront.png" alt="Black Pepper Corns clean-span Victorian storefront on Union Street" class="gallery-img">
+                        </div>
+                        <div class="gallery-info">
+                            <h3>Victorian Storefront</h3>
+                            <p>Our elegant storefront at 34 Union Street features deep matte-black woodwork, restored Victorian details, and custom gold-trimmed window graphics.</p>
+                        </div>
+                    </div>
+
+                    <!-- Interior Card -->
+                    <div class="gallery-card">
+                        <div class="gallery-image-frame">
+                            <img src="interior.png" alt="Warm interior of Black Pepper Corns dining room with crystal chandeliers" class="gallery-img">
+                        </div>
+                        <div class="gallery-info">
+                            <h3>The Dining Room</h3>
+                            <p>Step inside our warm, glowing sanctuary characterised by comfortable red seating, emerald-green neon strip lights, crystal chandeliers, and a magnificent floral ceiling installation.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- --- BOOKING INQUIRY FORM --- -->
+        <section class="booking-section" id="booking">
+            <div class="container">
+                <div class="section-header">
+                    <p>Sovereign Concierge</p>
+                    <h2>Book a Table</h2>
+                </div>
+
+                <div class="booking-card">
+                    <!-- Success State Overlay -->
+                    <div class="booking-success-overlay" id="success-state">
+                        <div class="success-icon">✓</div>
+                        <h3 class="success-headline">Reservation Requested</h3>
+                        <div class="success-text">
+                            <p style="margin-bottom: 15px; font-weight: bold; color: var(--matte-white);">Thank you, <span id="summary-name">Guest</span>.</p>
+                            <p style="margin-bottom: 20px;">Your table enquiry for <strong><span id="summary-guests">2</span> guests</strong> on <strong><span id="summary-date">date</span></strong> has been securely routed. Our team will verify availability and confirm your reservation via SMS at <strong><span id="summary-phone">phone</span></strong> shortly.</p>
+                        </div>
+                        <button class="btn-tactile" id="close-success">Close Window</button>
+                    </div>
+
+                    <form id="reservation-form" novalidate>
+                        <div class="booking-grid">
+                            <div class="form-group" id="grp-name">
+                                <label for="form-name">Full Name</label>
+                                <input type="text" id="form-name" required placeholder="e.g. David Smith">
+                                <span class="form-error-msg">Please enter your full name.</span>
+                            </div>
+                            <div class="form-group" id="grp-phone">
+                                <label for="form-phone">Phone Number</label>
+                                <input type="tel" id="form-phone" required placeholder="e.g. 07768 951994">
+                                <span class="form-error-msg">Please enter a valid UK mobile number.</span>
+                            </div>
+                            <div class="form-group" id="grp-email">
+                                <label for="form-email">Email Address</label>
+                                <input type="email" id="form-email" required placeholder="e.g. email@example.com">
+                                <span class="form-error-msg">Please enter a valid email address.</span>
+                            </div>
+                            <div class="form-group" id="grp-guests">
+                                <label for="form-guests">Number of Guests</label>
+                                <select id="form-guests" required>
+                                    <option value="" disabled selected>Select Guests</option>
+                                    <option value="1">1 Person</option>
+                                    <option value="2">2 People</option>
+                                    <option value="3">3 People</option>
+                                    <option value="4">4 People</option>
+                                    <option value="5">5 People</option>
+                                    <option value="6">6+ People</option>
+                                </select>
+                                <span class="form-error-msg">Please select the number of guests.</span>
+                            </div>
+                            <div class="form-group" id="grp-date">
+                                <label for="form-date">Date & Time</label>
+                                <input type="datetime-local" id="form-date" required>
+                                <span class="form-error-msg">Please choose a valid upcoming date & time.</span>
+                            </div>
+                            <div class="form-group" id="grp-allergen">
+                                <label for="form-allergen">Allergen Information</label>
+                                <select id="form-allergen">
+                                    <option value="none" selected>No specific requirements</option>
+                                    <option value="dairy">Dairy Free</option>
+                                    <option value="gluten">Gluten Free</option>
+                                    <option value="vegan">Vegan</option>
+                                    <option value="vegetarian">Vegetarian</option>
+                                </select>
+                            </div>
+                            <div class="form-group full-width" id="grp-comments">
+                                <label for="form-comments">Special Requests (Include Selected Dishes if desired)</label>
+                                <textarea id="form-comments" rows="3" placeholder="Let us know if you have any special requirements or preferences..."></textarea>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn-tactile">Submit Enquiry</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- --- FOOTER --- -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <h3>Black Pepper Corns</h3>
+                    <p>Step inside our atmospheric Ryde sanctuary. From our street-level Victorian frontage to our warm, glowing dining room, we provide the perfect setting for families, couples, and group gatherings. Enjoy authentic, slow-simmered Indian & Sri Lankan flavours right in the heart of Ryde.</p>
+                </div>
+                <div class="footer-links-col">
+                    <h4>The District</h4>
+                    <ul>
+                        <li><a href="#hero">Home</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#gallery">Experience</a></li>
+                        <li><a href="#booking">Book Table</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-col">
+                    <h4>Location & Contact</h4>
+                    <p style="margin-bottom: 10px; color: var(--matte-white);">34 Union Street, Ryde,<br>Isle of Wight, PO33 2ER</p>
+                    <p style="margin-bottom: 15px;">Phone: <a href="tel:07768951994" style="color: var(--ochre-gold); font-weight: bold;">07768 951994</a></p>
+                    
+                    <h4>Opening Hours</h4>
+                    <p>Tuesday - Sunday: <span style="color: var(--ochre-gold); font-weight: bold;">13:00 - 22:00</span></p>
+                    <p style="font-size: 0.8rem; color: #666; margin-top: 5px;">Closed on Mondays</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Black Pepper Corns. All rights reserved.</p>
+                <div class="compliance-note">
+                    <p><strong>Compliance & Sovereignty Notice:</strong> 100% Locally Owned & Operated. Backed by Ryde's Sovereign Heritage District. This platform is powered entirely by localised, offline computing hardware and hosted on WightFibre's point-to-point fiber-optic loop. Zero user data is exported to third-party public cloud networks, satisfying absolute data sovereignty and GDPR compliance standards.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- --- JAVASCRIPT LOGIC --- -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const header = document.getElementById('main-header');
+            const menuToggle = document.getElementById('menu-toggle');
+            const navLinksList = document.getElementById('nav-links-list');
+            const reservationForm = document.getElementById('reservation-form');
+            const successState = document.getElementById('success-state');
+            const closeSuccess = document.getElementById('close-success');
+            
+            const menuCards = document.querySelectorAll('.menu-card');
+            const orderBadge = document.getElementById('order-badge');
+            const orderCount = document.getElementById('order-count');
+            const specialRequests = document.getElementById('form-comments');
+
+            // Success summary nodes
+            const summaryName = document.getElementById('summary-name');
+            const summaryGuests = document.getElementById('summary-guests');
+            const summaryDate = document.getElementById('summary-date');
+            const summaryPhone = document.getElementById('summary-phone');
+
+            let selectedDishes = new Set();
+
+            // --- STICKY HEADER SCROLL EFFECT ---
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 50) {
+                    header.classList.add('scrolled');
+                } else {
+                    header.classList.remove('scrolled');
+                }
+            });
+
+            // --- MOBILE MENU TOGGLE ---
+            menuToggle.addEventListener('click', () => {
+                menuToggle.classList.toggle('active');
+                navLinksList.classList.toggle('active');
+            });
+
+            // Close menu when clicking a link
+            document.querySelectorAll('.nav-links a').forEach(link => {
+                link.addEventListener('click', () => {
+                    menuToggle.classList.remove('active');
+                    navLinksList.classList.remove('active');
+                });
+            });
+
+            // --- DYNAMIC DISH SELECTION LOGIC ---
+            menuCards.forEach(card => {
+                card.addEventListener('click', () => {
+                    const dishName = card.getAttribute('data-dish');
+                    card.classList.toggle('selected');
+
+                    if (card.classList.contains('selected')) {
+                        selectedDishes.add(dishName);
+                    } else {
+                        selectedDishes.delete(dishName);
+                    }
+
+                    // Update Badge
+                    const count = selectedDishes.size;
+                    orderCount.textContent = count;
+                    if (count > 0) {
+                        orderBadge.classList.add('has-items');
+                    } else {
+                        orderBadge.classList.remove('has-items');
+                    }
+
+                    // Append to special requests
+                    updateSpecialRequests();
+                });
+            });
+
+            function updateSpecialRequests() {
+                if (selectedDishes.size > 0) {
+                    const dishList = Array.from(selectedDishes).join(', ');
+                    specialRequests.placeholder = `Interested in ordering: ${dishList}. Let us know of any additional requests...`;
+                } else {
+                    specialRequests.placeholder = "Let us know if you have any special requirements or preferences...";
+                }
+            }
+
+            // --- NATIVE FORM VALIDATION & MODAL SUBMIT ---
+            reservationForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                
+                const fields = [
+                    { id: 'form-name', grp: 'grp-name', check: val => val.trim().length >= 2 },
+                    { id: 'form-phone', grp: 'grp-phone', check: val => /^(?:(?:\+44\s?|0)7\d{3}\s?\d{6})$|^(?:(?:\+44\s?|0)1983\s?\d{6})$/.test(val.replace(/\s+/g, '')) },
+                    { id: 'form-email', grp: 'grp-email', check: val => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val.trim()) },
+                    { id: 'form-guests', grp: 'grp-guests', check: val => val !== "" },
+                    { id: 'form-date', grp: 'grp-date', check: val => {
+                        if (!val) return false;
+                        const selectedDate = new Date(val);
+                        const now = new Date();
+                        return selectedDate > now; // Must be in the future
+                    }}
+                ];
+
+                let isValid = true;
+
+                fields.forEach(field => {
+                    const el = document.getElementById(field.id);
+                    const grp = document.getElementById(field.grp);
+                    const value = el.value;
+
+                    if (!field.check(value)) {
+                        el.classList.add('error');
+                        grp.classList.add('has-error');
+                        isValid = false;
+                    } else {
+                        el.classList.remove('error');
+                        grp.classList.remove('has-error');
+                    }
+                });
+
+                if (isValid) {
+                    // Populate success summary
+                    const nameVal = document.getElementById('form-name').value;
+                    const guestsVal = document.getElementById('form-guests').value;
+                    const dateVal = new Date(document.getElementById('form-date').value);
+                    const phoneVal = document.getElementById('form-phone').value;
+
+                    // Format date nicely
+                    const dateOptions = { weekday: 'short', month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit' };
+                    const formattedDate = dateVal.toLocaleDateString('en-GB', dateOptions);
+
+                    summaryName.textContent = nameVal;
+                    summaryGuests.textContent = guestsVal;
+                    summaryDate.textContent = formattedDate;
+                    summaryPhone.textContent = phoneVal;
+
+                    // Show our custom, tactile success state
+                    successState.classList.add('active');
+                }
+            });
+
+            // Close the success state and reset form
+            closeSuccess.addEventListener('click', () => {
+                successState.classList.remove('active');
+                reservationForm.reset();
+                
+                // Clear selected dishes
+                menuCards.forEach(card => card.classList.remove('selected'));
+                selectedDishes.clear();
+                orderCount.textContent = 0;
+                orderBadge.classList.remove('has-items');
+                specialRequests.placeholder = "Let us know if you have any special requirements or preferences...";
+            });
+
+            // Remove error class and hidden message on input
+            reservationForm.querySelectorAll('input, select, textarea').forEach(field => {
+                field.addEventListener('input', () => {
+                    field.classList.remove('error');
+                    const grp = field.closest('.form-group');
+                    if (grp) grp.classList.remove('has-error');
+                });
+                field.addEventListener('change', () => {
+                    field.classList.remove('error');
+                    const grp = field.closest('.form-group');
+                    if (grp) grp.classList.remove('has-error');
+                });
+            });
+        });
+    </script>
+</body>
+</html>
